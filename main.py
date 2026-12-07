@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# One original office-life joke in a single sentence:
+"""Write the entry: a single-sentence office joke about a printer with suspiciously good timing, under 200 characters."""
 import os
 
-SENTENCE = "Our office printer only jams when the deadline is in five minutes, which is how I learned it has a better sense of timing than our project manager."
+SENTENCE = "Our office printer only jams when a deadline is five minutes away, which is how I know it has a better sense of timing than our project manager."
 
 
 def main():
